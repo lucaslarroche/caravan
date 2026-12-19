@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/images/caravan-logo-transparent.png" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/caravan-logo-on-dark.svg" />
+    <img src="./assets/brand/caravan-logo-on-light.svg" alt="Caravan" width="400" />
+  </picture>
 </p>
 
 # Caravan Monorepo
