@@ -19,7 +19,7 @@ import ScriptIcon from "@mui/icons-material/Code";
 import CreateIcon from "@mui/icons-material/Create";
 import TestIcon from "@mui/icons-material/CheckCircle";
 import HelpIcon from "@mui/icons-material/Help";
-import Logo from "../../public/images/landing/logo_mark_white.webp";
+import Logo from "../images/caravan-wordmark-white.svg";
 import { useStyles } from "./Navbar.styles";
 
 const NavItem = ({ href, title, icon, classes }) => {
@@ -45,15 +45,20 @@ NavItem.propTypes = {
 };
 
 const NavbarHeader = ({ classes }) => (
-  <AppBar position="static">
+  <AppBar position="static" elevation={0}>
     <Toolbar className={classes.toolbar}>
       <Button
         className={`${classes.logoButton} logoButton`}
         variant="contained"
+        disableElevation
         component={Link}
         to="/"
       >
-        <img src={Logo} alt="Logo" style={{ width: 97, height: 77 }} />
+        <img
+          src={Logo}
+          alt="Caravan Logo"
+          style={{ width: "auto", height: 24 }}
+        />
       </Button>
     </Toolbar>
   </AppBar>

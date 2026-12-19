@@ -78,8 +78,8 @@ const AppContent = () => {
           sx={{
             mr: 2,
             position: "fixed",
-            top: 16,
-            left: 16,
+            top: mobileOpen ? { xs: 8, sm: 12 } : 16,
+            left: mobileOpen ? DRAWER_WIDTH - 56 : 16,
             zIndex: theme.zIndex.drawer + 1,
             bgcolor: mobileOpen ? "primary.main" : "transparent",
             color: mobileOpen ? "white" : "inherit",

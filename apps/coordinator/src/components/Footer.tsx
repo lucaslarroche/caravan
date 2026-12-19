@@ -3,7 +3,7 @@ import React from "react";
 import { Grid, Box } from "@mui/material";
 import { externalLink } from "utils/ExternalLink";
 
-import logo from "../images/logo.png";
+import logo from "../images/unchained-logo.svg";
 
 const Footer = () => (
   <Box mt={2}>
@@ -12,12 +12,7 @@ const Footer = () => (
       <Grid item sm={2}>
         {externalLink(
           "https://www.unchained.com",
-          <img
-            src={logo}
-            className="logo"
-            alt="Unchained Capital logo"
-            height="32"
-          />,
+          <img src={logo} className="logo" alt="Unchained logo" height="32" />,
         )}
       </Grid>
 

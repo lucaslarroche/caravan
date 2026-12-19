@@ -9,6 +9,6 @@
   "name": "Caravan Documentation",
   "plugin": ["typedoc-theme-hierarchy"],
   "theme": "hierarchy",
-  "favicon": "./assets/images/caravan-logo-transparent.png",
+  "favicon": "./assets/brand/caravan-icon-canvas.svg",
   "readme": "README.md"
 }
