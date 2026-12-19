@@ -33,10 +33,8 @@ export const useStyles = makeStyles((theme: Theme) =>
         outline: "none",
         boxShadow: "none",
         fontWeight: "bold",
-        transition: "transform 0.2s ease",
         "&:hover": {
           backgroundColor: "#fff",
-          transform: "scale(1.02)",
           boxShadow: "none",
         },
         "@media (max-width: 600px)": {
@@ -105,12 +103,8 @@ export const useStyles = makeStyles((theme: Theme) =>
       alignItems: "center",
     },
     logoImage: {
-      width: 97,
-      height: 77,
-      transition: "transform 0.2s ease",
-      "&:hover": {
-        transform: "scale(1.05)",
-      },
+      width: "auto",
+      height: 24,
     },
   }),
 );

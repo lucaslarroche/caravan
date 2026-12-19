@@ -60,11 +60,10 @@ export const useStyles = makeStyles(() =>
       boxShadow: "none",
       width: "100%",
       display: "flex",
-      justifyContent: "center",
+      justifyContent: "flex-start",
       alignItems: "center",
       "&:hover": {
-        backgroundColor: "rgba(0, 0, 0, 0.04)",
-        transform: "scale(1.02)",
+        backgroundColor: "transparent",
         boxShadow: "none",
       },
       "&:focus": {
@@ -73,18 +72,28 @@ export const useStyles = makeStyles(() =>
       },
       "&.MuiButton-root": {
         color: "#1976d2",
+        backgroundColor: "transparent",
+        boxShadow: "none",
+        justifyContent: "flex-start",
+        paddingLeft: 24,
+        paddingRight: 24,
       },
+      "&.MuiButton-root:hover, &.MuiButton-root:active, &.MuiButton-root.Mui-focusVisible":
+        {
+          backgroundColor: "transparent",
+          boxShadow: "none",
+        },
       "&.MuiButton-root[variant='contained']": {
         backgroundColor: "#00478e",
         color: "#fff",
-        padding: 0,
+        padding: "0 24px",
         fontSize: "2rem",
         outline: "none",
         boxShadow: "none",
         textTransform: "none",
         width: "100%",
         display: "flex",
-        justifyContent: "center",
+        justifyContent: "flex-start",
         alignItems: "center",
         "&:focus": {
           outline: "none",

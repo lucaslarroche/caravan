@@ -8,7 +8,7 @@ import ShieldIcon from "@mui/icons-material/Shield";
 import DevicesIcon from "@mui/icons-material/Devices";
 import StorageIcon from "@mui/icons-material/Storage";
 import { Link, useLocation } from "react-router-dom";
-import Logo from "../../public/images/landing/logo_mark.webp";
+import Logo from "../images/caravan-logo-on-light.svg";
 import { useStyles } from "./LandingPage.styles";
 
 const LandingPage = () => {
@@ -385,7 +385,7 @@ const LandingPage = () => {
               <img
                 src={Logo}
                 alt="Caravan Logo"
-                style={{ width: "120px", height: "auto" }}
+                style={{ width: "auto", height: "24px" }}
               />
               <span
                 style={{
