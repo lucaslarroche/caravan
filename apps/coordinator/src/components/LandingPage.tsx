@@ -9,6 +9,7 @@ import DevicesIcon from "@mui/icons-material/Devices";
 import StorageIcon from "@mui/icons-material/Storage";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "../images/caravan-logo-on-light.svg";
+import UnchainedLogo from "../images/unchained-logo.svg";
 import { useStyles } from "./LandingPage.styles";
 
 const LandingPage = () => {
@@ -138,7 +139,7 @@ const LandingPage = () => {
               <h3 className={classes.cardTitle}>Interoperable coordinators</h3>
               <div className={classes.cardLogos}>
                 <img
-                  src="/images/landing/unchained.webp"
+                  src={UnchainedLogo}
                   alt="Unchained"
                   className={classes.cardLogo}
                   loading="lazy"
@@ -398,9 +399,9 @@ const LandingPage = () => {
                 <span style={{ fontSize: "24px" }}>×</span>
               </span>
               <img
-                src="/images/landing/unchained.webp"
+                src={UnchainedLogo}
                 alt="Unchained Logo"
-                style={{ width: "180px", height: "auto" }}
+                style={{ width: "auto", height: "30px" }}
               />
             </div>
             <span
